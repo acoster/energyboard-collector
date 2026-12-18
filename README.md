@@ -139,3 +139,7 @@ python -m pytest -q
 The tests run the collector against a fake energyboard API and
 VictoriaMetrics, including an expired token, a failed token refresh and a
 wrong password.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
